@@ -218,3 +218,4 @@ aws configure
 # Reinicializar si hay problemas
 terraform init -reconfigure
 ```
+# tacticore-terraform
